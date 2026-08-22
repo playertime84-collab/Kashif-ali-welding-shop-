@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-display {
+    font-family: 'Barlow Condensed', 'Oswald', sans-serif;
+  }
+  .font-heading {
+    font-family: 'Oswald', 'Barlow Condensed', sans-serif;
+  }
+  .font-body {
+    font-family: 'Plus Jakarta Sans', 'Outfit', system-ui, sans-serif;
+  }
+}
+
+/* Custom ember/spark ambient glow */
+@keyframes spark-float {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(-20px) scale(1.1);
+    opacity: 0.4;
+  }
+}
+
+.animate-spark {
+  animation: spark-float 6s ease-in-out infinite;
+}
+
